@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and artifacts
+Datasets/
+checkpoints/
+vis/
+subgraph_images/
+*.png
+*.pt
+*.pkl
+
